@@ -52,10 +52,14 @@ Profile: /user/00001/profile
 Delivery /delivery/00002
 ```
 
-| First Header  | Second Header |
+> :id number
+> :name string
+
+| Resource  | RESTful URL |
 | --- | --- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Vendor | /vendors/:id  |
+| Dish   | /dishes/:id  |
+
 
 
 ? 批量删除订单: delete delivery
